@@ -30,13 +30,16 @@
 ---
 
 ## Información Académica
-* **Modalidad:** Trabajo Grupal (Equipo Bioguardianes)
-* **Universidad:** Universidad Nacional Federico Villarreal (UNFV)
-* **Facultad:** Facultad de Ingeniería Geográfica, Ambiental y Ecoturismo (FIGAE)
-* **Escuela Profesional:** Ingeniería Ambiental
-* **Asignatura:** Evaluación y Monitoreo de Flora, Fauna y Ecosistemas
-* **Sección:** TC
-* **Semestre Académico:** 2026-II
+
+| Campo | Detalle |
+| :--- | :--- |
+| 🏛️ **Universidad** | Universidad Nacional Federico Villarreal (`UNFV`) |
+| 🏢 **Facultad** | Facultad de Ingeniería Geográfica, Ambiental y Ecoturismo (`FIGAE`) |
+| 🎓 **Escuela Profesional** | Ingeniería Ambiental |
+| 📚 **Asignatura** | Evaluación y Monitoreo de Flora, Fauna y Ecosistemas |
+| 👥 **Modalidad** | Trabajo Grupal — **Equipo Bioguardianes** |
+| 🏷️ **Sección** | `TC` |
+| 📅 **Semestre Académico** | `2026-II` |
 
 ## Integrantes
 
