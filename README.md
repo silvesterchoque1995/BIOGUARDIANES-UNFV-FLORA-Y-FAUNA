@@ -64,7 +64,7 @@
 
 | # | Práctica | Modalidad | Carpeta |
 | :---: | :--- | :---: | :---: |
-| 1 | [Evaluación de expedientes técnicos de desbosque y competencias profesionales](./practica-01/) | Grupal | [Abrir carpeta](./practica-01/) |
+| 1 | [Evaluación de expedientes técnicos de desbosque y competencias profesionales](./practica-01/) | Individual | [Abrir carpeta](./practica-01/) |
 | 2 | [Diagnóstico de brechas entre las competencias profesionales del Ingeniero Ambiental](./practica-02/) | Grupal | [Abrir carpeta](./practica-02/) |
 | 3 | [Evaluación de flora y vegetación de la loma costera de Asia-Coayllo](./practica-03/) | Grupal | [Abrir carpeta](./practica-03/) |
 | 4 | [Caso Pacasmayo: Evaluación ecológica, servicios ecosistémicos y calidad visual](./practica-04/) | Grupal | [Abrir carpeta](./practica-04/) |
