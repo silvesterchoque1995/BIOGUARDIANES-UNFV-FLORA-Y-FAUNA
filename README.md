@@ -13,8 +13,6 @@
 <div align="center">
   <img src="BANNER.png" alt="Banner Bioguardianes UNFV" width="100%">
   <br><br>
-  
-  
   <br><br>
   <em>
     🌿 <b>BIOGUARDIANES UNFV</b> es un equipo de estudiantes de Ingeniería Ambiental de la Universidad Nacional Federico Villarreal comprometidos con la conservación, el análisis espacial y la gestión sostenible de los ecosistemas.<br>
