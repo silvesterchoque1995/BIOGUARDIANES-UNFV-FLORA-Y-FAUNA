@@ -11,7 +11,7 @@
 # Evaluación y Monitoreo de Flora, Fauna y Ecosistemas
 
 <div align="center">
-  <img src="BANNER.png" alt="Banner Bioguardianes UNFV" width="100%">
+  <img src=".github/BANNER.png" alt="Banner Bioguardianes UNFV" width="100%">
   <br><br>
   <br><br>
   <em>
@@ -40,7 +40,7 @@
 ## Integrantes
 
 <div align="center">
-  <img src="INTEGRANTES.png" alt="Equipo Bioguardianes UNFV" width="100%">
+  <img src=".github/INTEGRANTES.png" alt="Equipo Bioguardianes UNFV" width="100%">
 </div>
 <br>
 
