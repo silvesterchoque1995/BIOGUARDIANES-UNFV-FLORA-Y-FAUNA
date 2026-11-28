@@ -1,19 +1,50 @@
-# BIOGUARDIANES UNFV
-*Repositorio del grupo para la Sección TC*
+<div align="center">
+
+  📖 [LÉAME](#evaluación-y-monitoreo-de-flora-fauna-y-ecosistemas) &nbsp;&nbsp;
+  👥 [Integrantes](#integrantes) &nbsp;&nbsp;
+  📂 [Prácticas](#estructura-del-repositorio) &nbsp;&nbsp;
+  ![Licencia](https://shields.io)
+  ![CC](https://shields.io)
+
+</div>
+
+# Evaluación y Monitoreo de Flora, Fauna y Ecosistemas
+
+<div align="center">
+  <img src="BANNER.png" alt="Banner Bioguardianes UNFV" width="100%">
+  <br><br>
+  
+  ![UNFV](https://shields.io)
+  ![Carrera](https://shields.io)
+  <br>
+  ![Semestre](https://shields.io)
+  ![Ubicación](https://shields.io)
+  
+  <br><br>
+  <em>
+    Repositorio grupal del equipo <b>BIOGUARDIANES UNFV</b> para el curso de Evaluación y Monitoreo de Flora, Fauna y Ecosistemas (Sección TC).<br>
+    Todos los informes, mapas, análisis espaciales y evidencias están organizados por práctica para facilitar su consulta.
+  </em>
+</div>
+
+---
 
 ## Información Académica
+* **Modalidad:** Trabajo Grupal (Equipo Bioguardianes)
 * **Universidad:** Universidad Nacional Federico Villarreal (UNFV)
 * **Facultad:** Facultad de Ingeniería Geográfica, Ambiental y Ecoturismo (FIGAE)
 * **Escuela Profesional:** Ingeniería Ambiental
 * **Asignatura:** Evaluación y Monitoreo de Flora, Fauna y Ecosistemas
-* **Docente:** Ing. Cuya Matos, Oscar Alejandro
 * **Sección:** TC
 * **Semestre Académico:** 2026-II
 
-## Descripción del Proyecto
-Este repositorio contiene los informes, bases de datos, análisis espaciales y entregables desarrollados por el equipo **Bioguardianes** para el curso de Evaluación y Monitoreo de Flora, Fauna y Ecosistemas.
-
 ## Integrantes
+
+<div align="center">
+  <img src="INTEGRANTES.png" alt="Equipo Bioguardianes UNFV" width="100%">
+</div>
+<br>
+
 * Choque Dueñas, Silvester Maycol (2013020494)
 * Cruz Candia, Hellen Maily (2023036536)
 * López Casas, Gelly Cristina (2024038088)
