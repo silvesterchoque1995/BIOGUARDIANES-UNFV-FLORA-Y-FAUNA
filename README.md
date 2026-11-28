@@ -56,11 +56,14 @@
 | Zelada Laura, Elian Karen | `2022015633` | `TC` | ✅ 100% |
 
 ## Estructura del Repositorio
-* `practica-01/` - Evaluación de expedientes técnicos de desbosque y competencias profesionales para la gestión de flora, fauna y sistemas ecológicos
-* `practica-02/` - Diagnóstico de brechas entre las competencias profesionales del Ingeniero Ambiental
-* `practica-03/` - EVALUACIÓN DE FLORA Y VEGETACIÓN DE LA LOMA COSTERA DE ASIA-COAYLLO
-* `practica-04/` - Caso Pacasmayo
-* `practica-05/` - Repositorio de GitHub
+
+| # | Carpeta | Tema de la Práctica | Modalidad | Acceso |
+| :---: | :---: | :--- | :---: | :---: |
+| 1 | `practica-01/` | [Evaluación de expedientes técnicos de desbosque y competencias profesionales para la gestión de flora, fauna y sistemas ecológicos](./practica-01/) | Grupal | [📂 Abrir](./practica-01/) |
+| 2 | `practica-02/` | [Diagnóstico de brechas entre las competencias profesionales del Ingeniero Ambiental](./practica-02/) | Grupal | [📂 Abrir](./practica-02/) |
+| 3 | `practica-03/` | [Evaluación de flora y vegetación de la loma costera de Asia-Coayllo](./practica-03/) | Grupal | [📂 Abrir](./practica-03/) |
+| 4 | `practica-04/` | [Caso Pacasmayo: Análisis multitemporal de cobertura vegetal, servicios ecosistémicos (BACI), integridad ecológica (Hill/Ad Hoc) y calidad visual/fragilidad](./practica-04/) | Grupal | [📂 Abrir](./practica-04/) |
+| 5 | `practica-05/` | [Gestión y estructuración de repositorio colaborativo en GitHub (Base de datos y entregables del curso)](./practica-05/) | Grupal | [📂 Abrir](./practica-05/) |
 
 ## Prácticas
 
