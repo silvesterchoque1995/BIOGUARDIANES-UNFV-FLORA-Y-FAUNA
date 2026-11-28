@@ -25,6 +25,6 @@ Este repositorio contiene los informes, bases de datos, análisis espaciales y e
 ## Estructura del Repositorio
 * `practica-01/` - Evaluación de expedientes técnicos de desbosque y competencias profesionales para la gestión de flora, fauna y sistemas ecológicos
 * `practica-02/` - Diagnóstico de brechas entre las competencias profesionales del Ingeniero Ambiental
-* `practica-03/` - Práctica de evaluación de flora y vegetación
+* `practica-03/` - EVALUACIÓN DE FLORA Y VEGETACIÓN DE LA LOMA COSTERA DE ASIA-COAYLLO
 * `practica-04/` - Caso Pacasmayo
 * `practica-05/` - Repositorio de GitHub
