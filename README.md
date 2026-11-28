@@ -14,12 +14,6 @@
   <img src="BANNER.png" alt="Banner Bioguardianes UNFV" width="100%">
   <br><br>
   
-  ![UNFV](https://shields.io)
-  ![Carrera](https://shields.io)
-  <br>
-  ![Semestre](https://shields.io)
-  ![Ubicación](https://shields.io)
-  
   
   <br><br>
   <em>
