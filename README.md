@@ -22,11 +22,6 @@
   
    <br><br>
   
-  <img src="https://shields.io" alt="UNFV">
-  <img src="https://shields.io" alt="Carrera">
-  <br>
-  <img src="https://shields.io" alt="Semestre">
-  <img src="https://shields.io" alt="Ubicación">
   
   <br><br>
   <em>
