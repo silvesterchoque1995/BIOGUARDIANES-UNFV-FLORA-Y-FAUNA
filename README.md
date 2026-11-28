@@ -2,9 +2,9 @@
 
   📖 [LÉAME](#evaluación-y-monitoreo-de-flora-fauna-y-ecosistemas) &nbsp;&nbsp;
   👥 [Integrantes](#integrantes) &nbsp;&nbsp;
-  📂 [Prácticas](#estructura-del-repositorio) &nbsp;&nbsp;
-  ![Licencia](https://shields.io)
-  ![CC](https://shields.io)
+  📂 [Prácticas](#estructura-del-repositorio)
+
+</div>
 
 </div>
 
