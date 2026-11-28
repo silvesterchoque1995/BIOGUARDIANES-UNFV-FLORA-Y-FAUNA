@@ -20,12 +20,23 @@
   ![Semestre](https://shields.io)
   ![Ubicación](https://shields.io)
   
+   <br><br>
+  
+  <img src="https://shields.io" alt="UNFV">
+  <img src="https://shields.io" alt="Carrera">
+  <br>
+  <img src="https://shields.io" alt="Semestre">
+  <img src="https://shields.io" alt="Ubicación">
+  
   <br><br>
   <em>
-    Repositorio grupal del equipo <b>BIOGUARDIANES UNFV</b> para el curso de Evaluación y Monitoreo de Flora, Fauna y Ecosistemas (Sección TC).<br>
-    Todos los informes, mapas, análisis espaciales y evidencias están organizados por práctica para facilitar su consulta.
+    🌿 <b>BIOGUARDIANES UNFV</b> es un equipo de estudiantes de Ingeniería Ambiental de la Universidad Nacional Federico Villarreal comprometidos con la conservación, el análisis espacial y la gestión sostenible de los ecosistemas.<br>
+    Este repositorio centraliza nuestras investigaciones, evaluaciones ecológicas, cartografía temática y bases de datos desarrolladas en la asignatura de <b>Evaluación y Monitoreo de Flora, Fauna y Ecosistemas (Sección TC)</b>.
   </em>
 </div>
+
+---
+
 
 ---
 
