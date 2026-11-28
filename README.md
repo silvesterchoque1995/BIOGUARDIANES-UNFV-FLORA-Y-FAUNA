@@ -20,8 +20,6 @@
   ![Semestre](https://shields.io)
   ![Ubicación](https://shields.io)
   
-   <br><br>
-  
   
   <br><br>
   <em>
